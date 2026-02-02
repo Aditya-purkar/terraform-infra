@@ -1,0 +1,9 @@
+terraform.tfstate.1769935691.backup
+terraform.tfstate.1769937984.backup
+terrakey-ec2
+terrakey-ec2.pub
+aws
+awscliv2.zip
+.terraform
+remote-backend/terraform.tfstate
+remote-backend/terraform.tfstate.backup
